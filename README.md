@@ -121,7 +121,6 @@ Durante el desarrollo del proyecto se utilizaron Google Gemini y ChatGPT como he
 - IA T4-B: revisión y optimización del código.
 - IA T4-C: evaluación crítica de la comunicación de resultados estadísticos.
 
-Las recomendaciones generadas por estas herramientas fueron evaluadas, adaptadas y verificadas mediante pruebas de funcionamiento.
 
 ## Limitaciones
 
