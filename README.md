@@ -111,7 +111,7 @@ python -m streamlit run app.py
 
 ## Aplicación en línea
 
-Publicación en Streamlit Community Cloud pendiente.
+[Publicación en Streamlit Community Cloud.](https://dashboard-terremotos-unad.streamlit.app/)
 
 ## Uso de inteligencia artificial
 
